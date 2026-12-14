@@ -1,0 +1,19 @@
+{
+  "entity.familytime.wolf_mama": "Wolf Mama",
+  "entity.familytime.wolf_child": "Wolf Child",
+  "block.familytime.feeding_trough": "Feeding Trough",
+  "block.familytime.wolf_bed": "Wolf Bed",
+  "item.familytime.feeding_trough": "Feeding Trough",
+  "item.familytime.wolf_bed": "Wolf Bed",
+  "screen.familytime.wolf_mama": "Wolf Mama Menu",
+  "screen.familytime.wolf_child": "Wolf Child Menu",
+  "gui.familytime.make_child": "Make a Child",
+  "gui.familytime.toggle_follow": "Stay / Follow",
+  "gui.familytime.gather_wood": "Gather Wood",
+  "gui.familytime.wood_amount": "Wood amount",
+  "message.familytime.need_bed": "A bed is needed nearby to have a child!",
+  "message.familytime.child_born": "A Wolf Child has been born!",
+  "message.familytime.mama_staying": "Wolf Mama is now staying.",
+  "message.familytime.mama_following": "Wolf Mama is now following you.",
+  "message.familytime.gathering_started": "Wolf Child started gathering wood: %s"
+}

@@ -1,0 +1,9 @@
+/summon familytime_mod:wolf_mama
+/kill @e
+/summon familytime_mod:wolf_mama
+/kill @e
+/summon familytime_mod:wolf_mama
+/time set day
+/kill @e
+/give @s familytime:wolf_bed
+/time set night

@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-14 15:22:49 +0400"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:savanna_plateau": "2026-12-14 15:23:51 +0400",
+      "minecraft:savanna": "2026-12-14 15:23:49 +0400"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}

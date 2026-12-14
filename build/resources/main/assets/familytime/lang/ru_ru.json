@@ -1,0 +1,19 @@
+{
+  "entity.familytime.wolf_mama": "Мама-волчица",
+  "entity.familytime.wolf_child": "Волчонок",
+  "block.familytime.feeding_trough": "Кормушка",
+  "block.familytime.wolf_bed": "Волчья лежанка",
+  "item.familytime.feeding_trough": "Кормушка",
+  "item.familytime.wolf_bed": "Волчья лежанка",
+  "screen.familytime.wolf_mama": "Меню Мамы-волчицы",
+  "screen.familytime.wolf_child": "Меню Волчонка",
+  "gui.familytime.make_child": "Сделать ребенка",
+  "gui.familytime.toggle_follow": "Стоять/Следовать",
+  "gui.familytime.gather_wood": "Собрать дерево",
+  "gui.familytime.wood_amount": "Количество дерева",
+  "message.familytime.need_bed": "Рядом нужна кровать!",
+  "message.familytime.child_born": "Родился волчонок!",
+  "message.familytime.mama_staying": "Мама-волчица теперь стоит на месте.",
+  "message.familytime.mama_following": "Мама-волчица теперь следует за вами.",
+  "message.familytime.gathering_started": "Волчонок пошел собирать дерево: %s"
+}

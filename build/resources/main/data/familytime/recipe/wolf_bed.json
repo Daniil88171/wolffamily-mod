@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PKP",
+    "PKP"
+  ],
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "K": { "tag": "minecraft:beds" }
+  },
+  "result": {
+    "id": "familytime:wolf_bed",
+    "count": 1
+  }
+}
